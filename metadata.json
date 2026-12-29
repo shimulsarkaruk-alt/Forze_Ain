@@ -1,0 +1,6 @@
+{
+  "name": "ফরজে আইন (FORZE AIN)",
+  "description": "২৭টি কাঠামোবদ্ধ ক্লাস, কুইক রিভিশন শিট এবং মূল্যায়ন ব্যবস্থাসহ প্রিমিয়াম ইসলামিক শিক্ষামূলক ওয়েব প্ল্যাটফর্ম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
